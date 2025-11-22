@@ -1,0 +1,15 @@
+{
+  "appTitle": "Event Manager",
+  "eventManagement": "Manage events",
+  "addEvent": "Add Event",
+  "editEvent": "Edit Event",
+  "deleteEvent": "Delete Event",
+  "eventTitle": "Event Title",
+  "startTime": "Start Time",
+  "endTime": "End Time",
+  "note": "Note",
+  "allDay": "All Day",
+  "save": "Save",
+  "delete": "Delete",
+  "cancel": "Cancel"
+}

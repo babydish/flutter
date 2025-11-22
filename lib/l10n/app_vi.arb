@@ -1,0 +1,15 @@
+{
+  "appTitle": "Quản lý sự kiện",
+  "eventManagement": "Quản lý sự kiện",
+  "addEvent": "Thêm sự kiện",
+  "editEvent": "Chỉnh sửa sự kiện",
+  "deleteEvent": "Xóa sự kiện",
+  "eventTitle": "Tiêu đề sự kiện",
+  "startTime": "Thời gian bắt đầu",
+  "endTime": "Thời gian kết thúc",
+  "note": "Ghi chú",
+  "allDay": "Cả ngày",
+  "save": "Lưu",
+  "delete": "Xóa",
+  "cancel": "Hủy"
+}
